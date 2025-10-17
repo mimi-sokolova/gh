@@ -1,0 +1,14 @@
+name: hello-word
+
+on: push
+
+jobs:
+  hello-word-job:
+
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: check out reposotory code
+        uses: actions/checkout@v4
+        
+      
